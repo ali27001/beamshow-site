@@ -1,0 +1,10 @@
+:root{color-scheme:dark}
+body{margin:0;font:17px/1.6 -apple-system,system-ui,sans-serif;background:#120a24;color:#eee}
+main{max-width:720px;margin:0 auto;padding:48px 22px}
+h1{font-size:34px;line-height:1.2;margin:.2em 0}
+h2{font-size:21px;margin-top:2em}
+a{color:#ff5cb8}
+.hero{display:flex;gap:18px;align-items:center}
+.hero img{width:84px;height:84px;border-radius:20px}
+.muted{color:#aaa;font-size:15px}
+nav{margin-top:40px;display:flex;gap:18px;font-size:15px}
